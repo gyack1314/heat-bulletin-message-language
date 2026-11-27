@@ -1,0 +1,37 @@
+{
+  "approved": [
+    {
+      "language": "en",
+      "template": "en-v1.msg",
+      "source": "zh-v1.msg",
+      "fact_contract": "c1",
+      "message": "morning",
+      "states": [
+        "exact",
+        "missing"
+      ]
+    },
+    {
+      "language": "fr",
+      "template": "fr-v2.msg",
+      "source": "zh-v2.msg",
+      "fact_contract": "c2",
+      "message": "morning",
+      "states": [
+        "exact",
+        "range",
+        "missing"
+      ]
+    }
+  ],
+  "previous_edition": {
+    "id": "july-8",
+    "template": "en-v1.msg",
+    "source": "zh-v1.msg",
+    "fact_contract": "c1"
+  },
+  "requested": [
+    "en",
+    "fr-CA"
+  ]
+}

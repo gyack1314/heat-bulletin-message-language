@@ -1,0 +1,51 @@
+{
+  "contracts": {
+    "c1": {
+      "heat": {
+        "status": [
+          "exact",
+          "missing"
+        ],
+        "unit": "degC",
+        "decimal_places": 1
+      }
+    },
+    "c2": {
+      "heat": {
+        "status": [
+          "exact",
+          "range",
+          "missing"
+        ],
+        "unit": "degC",
+        "decimal_places": 1
+      }
+    }
+  },
+  "editions": [
+    {
+      "id": "july-8",
+      "contract": "c1",
+      "heat": {
+        "status": "exact",
+        "value": "39.0"
+      }
+    },
+    {
+      "id": "july-9",
+      "contract": "c2",
+      "heat": {
+        "status": "range",
+        "min": "38.9",
+        "max": "39.1"
+      }
+    },
+    {
+      "id": "july-10",
+      "contract": "c2",
+      "heat": {
+        "status": "missing"
+      }
+    }
+  ]
+}

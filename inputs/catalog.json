@@ -1,0 +1,21 @@
+{
+  "source_language": "zh",
+  "variants": {
+    "zh": [
+      "zh-v1.msg",
+      "zh-v2.msg"
+    ],
+    "en": [
+      "en-v1.msg",
+      "en-v2.msg"
+    ],
+    "fr": [
+      "fr-v2.msg"
+    ],
+    "fr-CA": []
+  },
+  "fallback": {
+    "fr-CA": "fr",
+    "fr": "en"
+  }
+}
