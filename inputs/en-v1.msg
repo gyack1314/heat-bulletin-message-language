@@ -5,3 +5,4 @@ message risk(fact heat) {
   }
 }
 message morning(fact heat) { call risk(heat); }
+message evening(fact night) { call risk(night); }

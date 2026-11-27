@@ -9,7 +9,10 @@
       "states": [
         "exact",
         "missing"
-      ]
+      ],
+      "bindings": {
+        "heat": "heat"
+      }
     },
     {
       "language": "fr",
@@ -21,7 +24,23 @@
         "exact",
         "range",
         "missing"
-      ]
+      ],
+      "bindings": {
+        "heat": "heat"
+      }
+    },
+    {
+      "language": "en",
+      "template": "en-v1.msg",
+      "source": "zh-v1.msg",
+      "fact_contract": "c1",
+      "message": "evening",
+      "states": [
+        "exact"
+      ],
+      "bindings": {
+        "night": "night"
+      }
     }
   ],
   "previous_edition": {
@@ -33,5 +52,9 @@
   "requested": [
     "en",
     "fr-CA"
+  ],
+  "requested_messages": [
+    "morning",
+    "evening"
   ]
 }
